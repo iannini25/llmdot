@@ -56,6 +56,10 @@ Smaller, well-described PRs are merged faster than large multi-purpose ones.
 - Help others learn and improve.
 - Don't tolerate harassment.
 
+## Security
+
+Please don't report security vulnerabilities in a public issue. Use this repository's **Security** tab and choose **Report a vulnerability**, so the report stays private until a fix is ready. [SECURITY.md](./SECURITY.md) covers scope and response times.
+
 ## Questions
 
 Open an issue tagged `question` if you're unsure about:
